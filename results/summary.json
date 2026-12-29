@@ -1,0 +1,92 @@
+{
+  "endpoint": "SR-MMP",
+  "n_compounds": 5804,
+  "n_unparseable": 6,
+  "positive_rate": 0.15816678152997932,
+  "n_scaffolds": 1668,
+  "split_gap": {
+    "auroc_random": 0.91806359199583,
+    "auroc_scaffold": 0.8556413591274584,
+    "auroc_gap": 0.06242223286837156,
+    "ap_random": 0.748056900867988,
+    "ap_scaffold": 0.5410561565085092,
+    "ap_gap": 0.2070007443594788,
+    "ap_relative_drop": 0.2767179129278681
+  },
+  "split_instability": [
+    {
+      "split": "random",
+      "test_pos_rate_mean": 0.15805340223944875,
+      "test_pos_rate_sd": 0.0166890432712548,
+      "test_pos_rate_min": 0.13608957795004306,
+      "test_pos_rate_max": 0.18604651162790697,
+      "n_test_sd": 0.0
+    },
+    {
+      "split": "scaffold",
+      "test_pos_rate_mean": 0.1431378428709608,
+      "test_pos_rate_sd": 0.06709101277516089,
+      "test_pos_rate_min": 0.038173142467621,
+      "test_pos_rate_max": 0.2117039586919105,
+      "n_test_sd": 139.87539097353758
+    }
+  ],
+  "abstention": {
+    "frac_test_in_domain": {
+      "mean": 0.7065350651679645,
+      "sd": 0.23036530329335836
+    },
+    "test_pos_rate": {
+      "mean": 0.13717440437829836,
+      "sd": 0.07009931669646477
+    },
+    "retained_n": {
+      "mean": 860.0,
+      "sd": 217.98521866299916
+    },
+    "abstained_n": {
+      "mean": 395.4,
+      "sd": 348.38937348253825
+    },
+    "retained_accuracy": {
+      "mean": 0.8893921283712372,
+      "sd": 0.04799213059981616
+    },
+    "abstained_accuracy": {
+      "mean": 0.870602802318927,
+      "sd": 0.0798439908710387
+    },
+    "retained_balanced_accuracy": {
+      "mean": 0.6285590686692923,
+      "sd": 0.12268453687703505
+    },
+    "abstained_balanced_accuracy": {
+      "mean": 0.5262566436031961,
+      "sd": 0.04859981420036988
+    },
+    "retained_auroc": {
+      "mean": 0.8809843668812887,
+      "sd": 0.020797348636107087
+    },
+    "abstained_auroc": {
+      "mean": 0.8437069859615871,
+      "sd": 0.057007979791560165
+    },
+    "accuracy_gain": {
+      "mean": 0.018789326052310207,
+      "sd": 0.04870468524310422
+    },
+    "balanced_accuracy_gain": {
+      "mean": 0.10230242506609603,
+      "sd": 0.08581606982354587
+    },
+    "auroc_gain": {
+      "mean": 0.03727738091970147,
+      "sd": 0.07435122383512704
+    },
+    "brier_gain": {
+      "mean": -0.0037150449433316613,
+      "sd": 0.01720052610334567
+    }
+  }
+}
